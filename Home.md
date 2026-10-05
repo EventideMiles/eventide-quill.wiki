@@ -8,6 +8,7 @@ Setup, installation, and quick start live in the [README](https://github.com/Eve
 
 - **[Context management](Context-management)** — how Quill estimates and bounds what it sends to the model: automatic compaction, the deterministic fallback, long-manuscript handling, and matching the context window on local servers (llama.cpp, LM Studio, and other OpenAI-compatible endpoints).
 - **[Attachment metadata](Attachment-metadata)** — scan the image attachments in your vault for embedded Exif, XMP, IPTC, C2PA content credentials, and PNG text chunks, then strip them losslessly (pixels and color profiles untouched) from the Lorebook tab's Hygiene view.
+- **[AI-tell heuristics](AI-tell-heuristics)** — what Quill's deterministic stylistic-oddity signals look at (construction tells, tell-word density, sentence-opening variety), what they can never prove, and practical authorship hygiene for AI-assisted writers.
 
 ## Problems?
 
