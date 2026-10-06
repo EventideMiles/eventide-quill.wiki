@@ -2,6 +2,9 @@
 
 Eventide Quill ships a family of deterministic, local-only signals that surface *stylistic patterns common in machine-generated prose*. They run with zero AI cost and zero network access, alongside the prose linter and the manuscript dashboard. This page explains what each signal looks at, what it can and cannot tell you, and some practical hygiene habits for writing with AI assistance.
 
+> [!NOTE]
+> Introduced in Quill 2.3.0.
+
 ## What the heuristics flag
 
 ### Construction tells (linter rules)

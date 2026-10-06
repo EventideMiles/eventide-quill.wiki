@@ -1,6 +1,6 @@
 # Context management
 
-Quill is built for local models, and local models have finite context windows. Rather than letting a long conversation, review, or subagent run silently grow past what the server accepts, Quill estimates every request before it is sent and compacts history when it crosses a threshold you control.
+Eventide Quill is built for local models, and local models have finite context windows. Rather than letting a long conversation, review, or subagent run silently grow past what the server accepts, Quill estimates every request before it is sent and compacts history when it crosses a threshold you control.
 
 This page explains how that works — and how to configure the server side (llama.cpp, LM Studio, and similar OpenAI-compatible endpoints) so Quill's numbers match reality.
 
@@ -62,7 +62,7 @@ Two pipelines handle manuscripts too big for a single request:
 - **Tool results are truncated per tool.** Every vault and research tool declares a token cap. An oversized result is cut off with a `[result truncated at N tokens]` marker rather than flooding the conversation.
 - **Subagents run in fresh contexts.** A lorebook batch or research subagent starts with only its own system prompt and task brief — never your chat history — so a long batch cannot inflate the main conversation. The subagent's own loop is subject to the same compaction and fallback as everything else.
 
-## Local servers (llama.cpp / LM Studio / ninfer etc.)
+## Local servers (llama.cpp / LM Studio, etc.)
 
 This is the critical part for llama.cpp-style servers: **Quill compacts against the context window configured on its provider card — not the one your server actually enforces.** If the two disagree, the server wins: it rejects oversized requests (or crashes) before Quill's compaction ever gets a chance to help.
 

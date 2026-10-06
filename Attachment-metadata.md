@@ -1,6 +1,9 @@
 # Attachment metadata
 
-Quill can scan the image attachments in your vault for hidden embedded metadata and strip it out without touching the image itself. You'll find it under the **Lorebook tab → Hygiene** sub-tab. Nothing runs in the background — the scan happens only when you click the button, and nothing is modified until you confirm it.
+Eventide Quill can scan the image attachments in your vault for hidden embedded metadata and strip it out without touching the image itself. You'll find it under the **Lorebook tab → Hygiene** sub-tab. Nothing runs in the background — the scan happens only when you click the button, and nothing is modified until you confirm it.
+
+> [!NOTE]
+> Introduced in Quill 2.3.0.
 
 ## Why it matters
 
