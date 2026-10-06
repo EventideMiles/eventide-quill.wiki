@@ -30,7 +30,7 @@ Approval for saves follows **"Auto-save memories"** (default on): on, the write 
 
 ## How memories reach the model
 
-Hybrid retrieval keeps the default cost small. At the start of each co-writer session, Quill injects a compact **index** of the active pool plus the global pool — each memory as a heading, its block ID, a first-sentence preview, and its tags — capped by **"Max index entries"** (default 20, range 0–200). If entries were cut, the index says so and points the model at `recall_memory` for the rest. It looks like this in context:
+Hybrid retrieval keeps the default cost small. At the start of each co-writer session, Quill injects a compact **index** of the active pool plus the global pool — each memory as a heading, its block ID, a first-sentence preview, and its tags — each pool capped by **"Max index entries"** (default 20, range 0–200; the cap applies per pool, so a session can see up to twice that when both pools are full). If entries were cut, the index says so and points the model at `recall_memory` for the rest. It looks like this in context:
 
 ```
 ## Memories (Manuscript)
