@@ -31,6 +31,10 @@ Setup, installation, and quick start live in the [README](https://github.com/Eve
 - **[Memories](Memories)** — durable facts the AI learns about you and your manuscript, saved as plain Markdown in your vault that you can read, edit, or delete.
 - **[Attachment metadata](Attachment-metadata)** — scan the image attachments in your vault for embedded Exif, XMP, IPTC, C2PA content credentials, and PNG text chunks, then strip them losslessly (pixels and color profiles untouched) from the Lorebook tab's Hygiene view.
 
+## Sidebar width
+
+On desktop, Quill remembers the width you drag the right sidebar (where the Quill panel lives) to and restores it: if the sidebar's width resets on its own — for example after switching focus back to the editor — Quill puts your width back, and the remembered width survives a restart. Deliberate drags and window resizes are always treated as your choice, and mobile is unaffected (there the sidebar is a full-width overlay). If you're debugging a width jump, turn on **Debug logging** in Quill's settings and look for `[quill] sidebar width ...` lines describing each transition.
+
 ## Problems?
 
 If something misbehaves, check the README first, then open an [issue on GitHub](https://github.com/EventideMiles/eventide-quill/issues).
